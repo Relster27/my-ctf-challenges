@@ -1,0 +1,33 @@
+name: "ezspeedrun"
+category: Binary Exploitation
+description: |-
+    Author: relster
+
+####### DON'T CHANGE #######
+value: 500
+type: dynamic
+extra:
+    initial: 500
+    decay: 10
+    minimum: 100
+####### DON'T CHANGE #######
+
+connection_info: nc 18.142.213.62 9051
+
+flags:
+  - NCW26{bingung_mau_kasih_flag_apa_intinya_gudlak_ygy}
+
+tags:
+
+files:
+  - dist/dist.zip
+
+hints:
+  - Ez format string www
+  - The program does exit
+  - FSOP, Overwrite _IO_list_all with the address of your fake struct _IO_FILE_plus
+
+# Wave : 1
+state: hidden
+
+version: "0.1"

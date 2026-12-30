@@ -1,0 +1,3 @@
+# ezspeedrun
+
+Format string + FSOP

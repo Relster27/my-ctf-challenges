@@ -1,0 +1,9 @@
+services:
+  ezspeedrun:
+    image: ezspeedrun-img
+    build: .
+    restart: always
+    environment:
+      - TERM=xterm
+    ports:
+      - "9051:9051"
